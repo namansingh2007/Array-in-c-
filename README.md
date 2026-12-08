@@ -1,4 +1,4 @@
 # Array-in-c++
-operations on array
+Operations on array
 <br>
 Author - Naman Singh
