@@ -1,2 +1,2 @@
-# Array-in-c-
+# Array-in-c++
 operations on array
